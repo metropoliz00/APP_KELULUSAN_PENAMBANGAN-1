@@ -1,0 +1,6 @@
+{
+  "name": "Pengumuman Kelulusan UPT SD Negeri Penambangan 1",
+  "description": "Landing Page Pengumuman Kelulusan Tahun Ajaran 2025/2026 UPT SD Negeri Penambangan 1, Kecamatan Semanding",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

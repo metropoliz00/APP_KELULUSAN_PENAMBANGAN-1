@@ -1,0 +1,290 @@
+import { Student } from './types';
+
+export const STUDENTS_DATA: Student[] = [
+  {
+    no: 1,
+    name: "ALLIN ADELLIA PURNAMA SARI",
+    birthDetail: "Tuban, 4 Mei 2013",
+    parentName: "FERRY SETIAWAN PURNOMO PUTRO",
+    ni: "2086",
+    nisn: "3138426342",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 2,
+    name: "ALVINDHA GHIFFARI KHOIRINO",
+    birthDetail: "Tuban, 28 Juni 2013",
+    parentName: "SUNARKO",
+    ni: "2087",
+    nisn: "0133612789",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 3,
+    name: "AQILLA KANAYA UTAMA",
+    birthDetail: "Bandung, 8 Januari 2014",
+    parentName: "WIDIA UTAMA",
+    ni: "2134",
+    nisn: "3149594445",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 4,
+    name: "ARIEF NUR ROCHMAN",
+    birthDetail: "Tuban, 1 November 2013",
+    parentName: "SUTIKNO",
+    ni: "2088",
+    nisn: "0132728152",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 5,
+    name: "ARYA PUTRA MAHARDIKA",
+    birthDetail: "Tuban, 9 September 2013",
+    parentName: "SUTRISNO",
+    ni: "2089",
+    nisn: "3134212758",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 6,
+    name: "BILQIS ZUMROTUS ALIFIA",
+    birthDetail: "Tuban, 11 Februari 2013",
+    parentName: "LILIK AGUS TUBAN WIDODO",
+    ni: "2090",
+    nisn: "3138922544",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 7,
+    name: "DIAN EKA ANGGITA SABIANTI",
+    birthDetail: "Tuban, 24 Januari 2014",
+    parentName: "SUBIANTO",
+    ni: "2091",
+    nisn: "0141784908",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 8,
+    name: "DIVA MEINANDA SALSABILA",
+    birthDetail: "Tuban, 16 Mei 2013",
+    parentName: "BAMBANG SUPANDES",
+    ni: "2092",
+    nisn: "3133448353",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 9,
+    name: "EDY SUPRIYANTO",
+    birthDetail: "Tuban, 5 April 2013",
+    parentName: "WIDODO RAHARJO",
+    ni: "2093",
+    nisn: "0135358609",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 10,
+    name: "GALANG DZAKI IBADURROHMAN",
+    birthDetail: "Tuban, 16 September 2013",
+    parentName: "MUHAMMAD HAMIM",
+    ni: "2094",
+    nisn: "3132706907",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 11,
+    name: "ISTISYA SALSABILA AZZAHRA",
+    birthDetail: "Tuban, 23 Oktober 2013",
+    parentName: "ISTIYONO",
+    ni: "2095",
+    nisn: "0134987100",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 12,
+    name: "MOCH. ILHAM SETYAWAN",
+    birthDetail: "Tuban, 11 Juni 2013",
+    parentName: "IRFAN",
+    ni: "2096",
+    nisn: "0137161886",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 13,
+    name: "MUHAMAD FAJRI NUR ALFISYAHRIN",
+    birthDetail: "Johor, 28 Juli 2013",
+    parentName: "WIRYO HADI UTOMO",
+    ni: "2097",
+    nisn: "0133692907",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 14,
+    name: "MUHAMMAD HABIBI HIDAYATULLAH",
+    birthDetail: "Tuban, 24 Oktober 2013",
+    parentName: "LILIK MUNAWAR",
+    ni: "2098",
+    nisn: "3138206016",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 15,
+    name: "MUHAMMAD VAREZA AL FIKRIALAM SUTIKNO",
+    birthDetail: "Tuban, 29 April 2013",
+    parentName: "SUTIKNO",
+    ni: "2099",
+    nisn: "3134018928",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 16,
+    name: "MUHAMMAD ZAKY DWI SAPUTRA",
+    birthDetail: "Tuban, 25 Januari 2014",
+    parentName: "KASLAN",
+    ni: "2100",
+    nisn: "0149446800",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 17,
+    name: "NABILA NOVIANA AZZAHRA",
+    birthDetail: "Tuban, 4 September 2013",
+    parentName: "NOVI ASYHARI",
+    ni: "2101",
+    nisn: "3138628597",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 18,
+    name: "PUSPITA RIYA",
+    birthDetail: "Tuban, 6 November 2013",
+    parentName: "DARMAJU",
+    ni: "2102",
+    nisn: "0139663666",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 19,
+    name: "SAHRA SASKIA RANI",
+    birthDetail: "Tuban, 21 November 2013",
+    parentName: "KAHIR",
+    ni: "2103",
+    nisn: "0138768561",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 20,
+    name: "SATRIA DWI PUTRA",
+    birthDetail: "Tuban, 10 September 2013",
+    parentName: "TOMO",
+    ni: "2104",
+    nisn: "0133677705",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 21,
+    name: "SAYYIDATUN ROHMAH",
+    birthDetail: "Tuban, 27 Maret 2013",
+    parentName: "SAMI'AN",
+    ni: "2105",
+    nisn: "0138109098",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 22,
+    name: "SHA'ADATUL KHOIRIYAH",
+    birthDetail: "Tuban, 11 Desember 2013",
+    parentName: "MUHAMMAD RAFI'I",
+    ni: "2133",
+    nisn: "3135397137",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 23,
+    name: "SITI FA'IZATHUL IVA",
+    birthDetail: "Tuban, 8 Juni 2013",
+    parentName: "NANANG KURNIAWAN",
+    ni: "2106",
+    nisn: "3139304588",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 24,
+    name: "TAUFIQURROHMAN",
+    birthDetail: "Tuban, 14 Agustus 2013",
+    parentName: "BAMBANG EDI SUNARTO",
+    ni: "2107",
+    nisn: "0132167816",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 25,
+    name: "VALENTIA DWI AURORA",
+    birthDetail: "Tuban, 13 Februari 2014",
+    parentName: "MUGIK",
+    ni: "2108",
+    nisn: "0141261983",
+    gender: "P",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  },
+  {
+    no: 26,
+    name: "VIKY BRIAN AGUSTINO",
+    birthDetail: "Tuban, 16 Agustus 2013",
+    parentName: "BUDI NURCAHYONO",
+    ni: "2109",
+    nisn: "0131494945",
+    gender: "L",
+    status: "LULUS",
+    kelas: "Kelas VI"
+  }
+];
